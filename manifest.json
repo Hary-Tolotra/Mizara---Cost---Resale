@@ -1,0 +1,8 @@
+{
+  "name": "Mizara O'thentik — Cost & Resale",
+  "short_name": "Mizara O'thentik",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220"
+}
